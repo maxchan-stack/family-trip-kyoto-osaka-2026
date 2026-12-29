@@ -2711,10 +2711,9 @@
             var kyotoEl = document.getElementById("map-kyoto");
             if (kyotoEl && !kyotoMap) {
               kyotoMap = L.map("map-kyoto", { scrollWheelZoom: false }).setView([35.0040, 135.7590], 14);
-              L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {
-                minZoom: 5,
-                maxZoom: 18,
-                attribution: '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">地理院タイル</a>'
+              L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                maxZoom: 19,
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors'
               }).addTo(kyotoMap);
 
               // D1 Pins (Vermilion)
@@ -2735,10 +2734,9 @@
             var osakaEl = document.getElementById("map-osaka");
             if (osakaEl && !osakaMap) {
               osakaMap = L.map("map-osaka", { scrollWheelZoom: false }).setView([34.6550, 135.4550], 11);
-              L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {
-                minZoom: 5,
-                maxZoom: 18,
-                attribution: '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">地理院タイル</a>'
+              L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                maxZoom: 19,
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors'
               }).addTo(osakaMap);
 
               // D3 Pin (Sage)
